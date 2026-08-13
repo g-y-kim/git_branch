@@ -1,1 +1,4 @@
 main first
+auth add
+main add
+auth  re add
